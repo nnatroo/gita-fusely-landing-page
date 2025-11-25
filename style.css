@@ -1,0 +1,468 @@
+* {
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+
+body {
+    height: 8000px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 36px;
+}
+
+@media (max-width: 1024px) {
+    nav {
+        display: none;
+    }
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-family: Open Sans, serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgba(152, 147, 163, 1);
+    transition: all 0.2s;
+}
+
+.nav-link:hover {
+    color: rgba(47, 46, 65, 1);
+}
+
+.nav-link:after {
+    content: "";
+    width: 0;
+    height: 4px;
+    background-color: rgba(158, 153, 255, 1);
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: all 0.2s;
+}
+
+.nav-link:hover:after {
+    width: 100%;
+}
+
+.actions {
+    display: flex;
+    gap: 16px;
+}
+
+@media (max-width: 1024px) {
+    .actions {
+        display: none;
+    }
+}
+
+.actions-btn {
+    border: 1px solid rgba(108, 99, 255, 1);
+    background-color: transparent;
+    cursor: pointer;
+    padding: 16px 30px;
+    border-radius: 2px;
+    font-family: Open Sans, serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: rgba(108, 99, 255, 1);
+    transition: all 0.2s;
+    width: fit-content;
+}
+
+.get-started-btn {
+    background-color: rgba(108, 99, 255, 1);
+    color: #ffffff;
+}
+
+.get-started-btn:hover {
+    background-color: transparent;
+    color: rgba(108, 99, 255, 1);
+}
+
+.log-in-btn:hover {
+    background-color: rgba(108, 99, 255, 1);
+    color: #ffffff;
+}
+
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    .burger-menu {
+        display: flex;
+    }
+}
+
+.line {
+    width: 25px;
+    height: 3px;
+    border-radius: 1px;
+    background-color: rgba(108, 99, 255, 1);
+}
+
+.hero-section {
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    margin-top: 39px;
+}
+
+@media (max-width: 1280px) {
+    .hero-section {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 960px) {
+    .hero-section {
+        flex-direction: column;
+    }
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+}
+
+.hero-title {
+    font-family: Playfair Display, sans-serif;
+    font-weight: 700;
+    font-size: 86px;
+    line-height: 88px;
+    letter-spacing: -1px;
+    color: rgba(47, 46, 65, 1);
+}
+
+@media (max-width: 1168px) {
+    .hero-title {
+        font-size: 66px;
+    }
+}
+
+@media (max-width: 1168px) {
+    .hero-title {
+        font-size: 86px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 46px;
+        line-height: 50px;
+    }
+}
+
+.hero-description {
+    font-family: Open Sans, serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 34px;
+    color: rgba(152, 147, 163, 1);
+    max-width: 489px;
+}
+
+@media (max-width: 960px) {
+    .hero-description {
+        max-width: none;
+    }
+}
+
+.hero-banner {
+    width: 642px;
+}
+
+@media (max-width: 1280px) {
+    .hero-banner {
+        width: 500px;
+    }
+}
+
+@media (max-width: 1168px) {
+    .hero-banner {
+        width: 440px;
+    }
+}
+
+@media (max-width: 960px) {
+    .hero-banner {
+        width: 100%;
+    }
+}
+
+.testimonials-section {
+    display: flex;
+    gap: 102.7px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 47px;
+}
+
+@media (max-width: 768px) {
+    .testimonials-section-desktop {
+        display: none;
+    }
+}
+
+@media (max-width: 1280px) {
+    .testimonials-section {
+        gap: 0;
+        justify-content: space-between;
+    }
+}
+
+.testimonials-section-mobile {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .testimonials-section-mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 33px;
+    }
+}
+
+.testimonials-logo {
+    transition: all 0.2s;
+}
+
+.testimonials-logo:hover {
+    filter: brightness(0.2);
+}
+
+.logos-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+.flex-row-reversed {
+    flex-direction: row-reverse;
+}
+
+.detailed-examination-section {
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: space-between;
+    margin-top: 220px;
+}
+
+@media (max-width: 1024px) {
+    .detailed-examination-section {
+        flex-direction: column-reverse;
+        gap: 50px;
+        margin-top: 100px;
+    }
+}
+
+.detailed-examination-banner-wrapper {
+    width: 600px;
+}
+
+@media (max-width: 1368px) {
+    .detailed-examination-banner-wrapper {
+        width: 500px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .detailed-examination-banner-wrapper {
+        width: 100%;
+    }
+}
+
+.detailed-examination-banner {
+    width: 100%;
+}
+
+.detailed-examination-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    max-width: 400px;
+}
+
+@media (max-width: 1024px) {
+    .detailed-examination-content {
+        max-width: none;
+    }
+}
+
+.detailed-examination-title {
+    font-family: Playfair Display, serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 64px;
+    letter-spacing: -1px;
+    color: rgba(47, 46, 65, 1);
+}
+
+@media (max-width: 576px) {
+    .detailed-examination-title {
+        font-size: 34px;
+        line-height: 40px;
+    }
+}
+
+.detailed-examination-description {
+    font-family: Open Sans, serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 34px;
+    color: rgba(152, 147, 163, 1);
+}
+
+.detailed-examination-link {
+    font-family: Open Sans, serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: -1px;
+    color: rgba(47, 46, 65, 1);
+    text-decoration: none;
+    width: fit-content;
+    padding-inline: 4px;
+}
+
+.detailed-examination-link:before {
+    content: "";
+    width: 100%;
+    height: 10px;
+    background-color: rgba(197, 194, 255, 0.5);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.pricing-section {
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    margin-top: 220px;
+}
+
+.pricing-section-title {
+    text-align: center;
+    font-family: Playfair Display, serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 64px;
+    letter-spacing: -1px;
+    color: rgba(47, 46, 65, 1);
+}
+
+.pricing-cards-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.pricing-card {
+    background-color: rgba(236, 235, 255, 0.3);
+    width: 363px;
+    height: 421px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    padding: 46px 0;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.starter:hover,
+.premium:hover,
+.enterprise:hover {
+    background-color: rgba(108, 99, 255, 1);
+    padding-top: 70px;
+    padding-bottom: 100px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.pricing-card:hover .plan-type,
+.pricing-card:hover .price {
+    color: #ffffff;
+}
+
+.pricing-card:hover .features {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.plan-type {
+    font-family: Open Sans, serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: rgba(113, 112, 130, 1);
+}
+
+.price {
+    font-family: Open Sans, serif;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 56px;
+    letter-spacing: -2px;
+    color: rgba(47, 46, 65, 1);
+}
+
+.price span {
+    font-family: Open Sans, serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 56px;
+}
+
+.pricing-card ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+    align-items: center;
+}
+
+.pricing-card li {
+    font-family: Open Sans, serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 26px;
+    color: rgba(113, 112, 130, 1);
+}
+
+.pricing-card button {
+    background-color: #fff;
+}
+
+.pricing-card button:hover {
+    border: 1px solid rgb(255, 255, 255);
+}
